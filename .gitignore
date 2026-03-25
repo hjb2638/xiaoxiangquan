@@ -26,11 +26,6 @@ rpc/blog/blog-rpc
 
 # Old naming (if any)
 api/api
-rpc/*/user
-rpc/*/shop
-rpc/*/voucher
-rpc/*/order
-rpc/*/blog
 
 # IDE
 .idea/
